@@ -1,0 +1,9 @@
+name: graintools
+channels:
+  - conda-forge
+dependencies:
+  - numpy
+  - pyvista
+  - scipy
+  - matplotlib
+
